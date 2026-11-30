@@ -1,6 +1,6 @@
 # RepoSense
 
-A full-stack GitHub Repository Intelligence and Development Analytics Platform built with Angular, Spring Boot, and MySQL, featuring an experimental repository health scoring approach.
+A full-stack GitHub Repository Intelligence and Development Analytics Platform built with Angular, Spring Boot, featuring an experimental repository health scoring approach.
 
 ## Problem Statement
 
